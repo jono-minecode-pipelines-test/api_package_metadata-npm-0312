@@ -1,0 +1,45 @@
+{
+    "name": "04htvi",
+    "version": "2.2.9",
+    "description": "04htvi",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "edwardphillips30qe"
+    },
+    "license": "ISC",
+    "_id": "04htvi@2.2.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-1HG4dnU37fFr6PSal5h5ZWFqo5eh8zABc+JOXyCn00kr4wbYdXO2qaGlTZGCtDuPsLOqEQdYqNNJYhuMAO/A7w==",
+        "shasum": "749999b43dedcd85a337ef29ee16d1aafa984f8a",
+        "tarball": "https://registry.npmjs.org/04htvi/-/04htvi-2.2.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 747,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDf8KUDND523+szVgreqXYzbTaEuHVOecI6MnUSCYwQCAiAR7er2wzCTBXiIqDsGxxS0hcH1CooZJmYs0e0GDek/Pw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "edwardphillips30qe",
+        "email": "edwardphillips30qe@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "edwardphillips30qe",
+            "email": "edwardphillips30qe@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04htvi_2.2.9_1683410626079_0.0898640890442075"
+    },
+    "_hasShrinkwrap": false
+}

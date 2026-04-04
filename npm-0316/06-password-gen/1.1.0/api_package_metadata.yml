@@ -1,0 +1,49 @@
+{
+    "name": "06-password-gen",
+    "version": "1.1.0",
+    "description": "this cute ass package will be the next Paypal",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "axios": "^1.12.2"
+    },
+    "devDependencies": {},
+    "keywords": [],
+    "_id": "06-password-gen@1.1.0",
+    "_nodeVersion": "22.17.0",
+    "_npmVersion": "11.6.0",
+    "dist": {
+        "integrity": "sha512-NZncrC1rZz0/qz4Pw8hxhOoDFR1ld1twMOdt2BuKmCrk+5SZMjAufWkksGh6po4k4oD0FvRk9cOveTPwnfgkiQ==",
+        "shasum": "743bcdcd60c08522f4649db96103922cf8a63018",
+        "tarball": "https://registry.npmjs.org/06-password-gen/-/06-password-gen-1.1.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 957,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIBW/p7MNLXILY2CP3f81rbUAFbhjgFCn0kgLn7nsOuOsAiEA9zrCJbH4FIVi+Vx6CdV7X0ZSFrghI3q85YDmIoIF57c="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mcbear1",
+        "email": "yarden.shafir@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mcbear1",
+            "email": "yarden.shafir@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/06-password-gen_1.1.0_1758453973102_0.14068030121515673"
+    },
+    "_hasShrinkwrap": false
+}

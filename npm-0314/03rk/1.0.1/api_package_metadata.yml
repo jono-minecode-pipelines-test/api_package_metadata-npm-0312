@@ -1,0 +1,47 @@
+{
+    "name": "03rk",
+    "version": "1.0.1",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "moment": "^2.30.1"
+    },
+    "description": "",
+    "_id": "03rk@1.0.1",
+    "_nodeVersion": "18.14.2",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-KpneGFGVFt99TRp4LMXfy4l9cTLk9sBqqzBBbjRcVLNrmt9EPdtBrXPwBX+/WPW9J009545Phb1smnmdplKWcA==",
+        "shasum": "6131af6657b3493eefe4549aa42aa4797c552a11",
+        "tarball": "https://registry.npmjs.org/03rk/-/03rk-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1149,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIE/9RLZc++ES/ga0/6JLqh4LicVVGoJv+fdFGGovASMaAiBCI4qv2fCzq1GiK1DnPnR1YfSraOpZyeXit/D80n/Z1g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wzzhanghaozhe",
+        "email": "936219360@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wzzhanghaozhe",
+            "email": "936219360@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03rk_1.0.1_1718870855112_0.7084162036652237"
+    },
+    "_hasShrinkwrap": false
+}
