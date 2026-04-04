@@ -1,0 +1,53 @@
+{
+    "name": "009_countdown_timer",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "009_countdown_timer": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Muhammad Danish"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "readline-sync": "^1.4.10"
+    },
+    "_id": "009_countdown_timer@1.0.0",
+    "gitHead": "0ca1d68bc0f1c3b956bda4caea82582a8d2b5883",
+    "_nodeVersion": "20.3.1",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-+vo4FxhC3fasGQ9z+SYEmklIlG0bGxprV45sGU/cdTX7p0Hd3NO3i8YOZBOOS4apB5Img4ipgLcsUK9M5Z5jhw==",
+        "shasum": "02e03eff73485cb439e0f73ee10ad996e992620d",
+        "tarball": "https://registry.npmjs.org/009_countdown_timer/-/009_countdown_timer-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15888,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCPNYOenzyCP26JlQuL6iIKVx/Xtn4+i1WeoUBCs1vV1AIhAM9+8qOIG3Gqy/T+GSWltKGdbx4EVU6rFw/9q0iBM+Kv"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mdanixh",
+        "email": "azad.danish15@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mdanixh",
+            "email": "azad.danish15@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/009_countdown_timer_1.0.0_1699191664482_0.28238126292510723"
+    },
+    "_hasShrinkwrap": false
+}
