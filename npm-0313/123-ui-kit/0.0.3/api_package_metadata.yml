@@ -1,0 +1,73 @@
+{
+    "name": "123-ui-kit",
+    "version": "0.0.3",
+    "_id": "123-ui-kit@0.0.3",
+    "maintainers": [
+        {
+            "name": "2peex",
+            "email": "dmitrykomarovdev@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "6ec909d8e63473fef961c64e5bb2f274fdda52db",
+        "tarball": "https://registry.npmjs.org/123-ui-kit/-/123-ui-kit-0.0.3.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-JK74gPNQhvpVzq89UPQXCkZ5aWhpcEbF32KJppsKY/2Vg0zqZFQ9pBQC/Bxtobr255LEZ2VickkWMVDvk4H2Ow==",
+        "signatures": [
+            {
+                "sig": "MEYCIQDZ6Gm1aQa0hpFJnKk3RBgqGZXlfKPGVICp3wAk5Lx4LgIhAMRthr1yJkR5M2om/xLwvDZ2VxSN+ap0+MYBXhpQeesX",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 31351
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/123-ui-kit.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "private": false,
+    "scripts": {
+        "dev": "vite",
+        "lint": "eslint .",
+        "build": "tsc -b && vite build",
+        "preview": "vite preview"
+    },
+    "_npmUser": {
+        "name": "2peex",
+        "email": "dmitrykomarovdev@gmail.com"
+    },
+    "_npmVersion": "11.1.0",
+    "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+    "directories": {},
+    "_nodeVersion": "20.17.0",
+    "dependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "glob": "^11.0.1",
+        "vite": "^6.2.0",
+        "eslint": "^9.21.0",
+        "rollup": "^4.34.9",
+        "globals": "^15.15.0",
+        "@eslint/js": "^9.21.0",
+        "typescript": "~5.7.2",
+        "@types/node": "^22.13.9",
+        "@types/react": "^19.0.10",
+        "vite-plugin-dts": "^4.5.3",
+        "@types/react-dom": "^19.0.4",
+        "typescript-eslint": "^8.24.1",
+        "@vitejs/plugin-react": "^4.3.4",
+        "eslint-plugin-react-hooks": "^5.1.0",
+        "eslint-plugin-react-refresh": "^0.4.19"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/123-ui-kit_0.0.3_1741213532482_0.7847615356455022",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

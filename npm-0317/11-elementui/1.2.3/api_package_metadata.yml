@@ -1,0 +1,78 @@
+{
+    "name": "11-elementui",
+    "description": "A Vue.js project",
+    "author": {
+        "name": "wmq66"
+    },
+    "main": "./dist/index.js",
+    "version": "1.2.3",
+    "scripts": {
+        "dev": "webpack-dev-server --inline --hot --env.dev",
+        "build": "rimraf dist && webpack -p --progress --hide-modules  "
+    },
+    "dependencies": {
+        "element-china-area-data": "^5.0.2",
+        "element-ui": "^2.13.2",
+        "vue": "^2.5.16"
+    },
+    "engines": {
+        "node": ">=6"
+    },
+    "devDependencies": {
+        "@types/node": "^14.14.14",
+        "autoprefixer": "^6.6.0",
+        "babel-core": "^6.24.1",
+        "babel-loader": "^6.4.0",
+        "babel-preset-latest": "^6.24.1",
+        "babel-preset-vue-app": "^1.2.0",
+        "css-loader": "^0.27.0",
+        "file-loader": "^0.10.1",
+        "html-webpack-plugin": "^2.24.1",
+        "node-sass": "^4.9.0",
+        "postcss-loader": "^1.3.3",
+        "rimraf": "^2.5.4",
+        "sass-loader": "^7.0.3",
+        "sass-resources-loader": "^1.2.0-beta.1",
+        "style-loader": "^0.13.2",
+        "url-loader": "^0.5.8",
+        "vue-loader": "^13.3.0",
+        "vue-router": "^3.4.9",
+        "vue-template-compiler": "^2.5.16",
+        "webpack": "^2.4.1",
+        "webpack-dev-server": "^2.4.2"
+    },
+    "gitHead": "e0a8d01b0812d0d5b595af0bce16fd012ba8b361",
+    "_id": "11-elementui@1.2.3",
+    "_nodeVersion": "12.16.3",
+    "_npmVersion": "6.14.9",
+    "dist": {
+        "integrity": "sha512-H6ISDuxvI/7lglZ+RDzCZ06BfxbJPH1VS1EAj7oKmAUl3s4D+dqm5dMMquozULwEdAQG0p93DT+QFTaOYMg74Q==",
+        "shasum": "b4eb190c87fa99e1f0d404a6f07bf7a471b65fca",
+        "tarball": "https://registry.npmjs.org/11-elementui/-/11-elementui-1.2.3.tgz",
+        "fileCount": 166,
+        "unpackedSize": 727014,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf6zOGCRA9TVsSAnZWagAAhokP/iSAClGOtVj099KRdFMq\neyn1shfskZzPKmI5Jys/RtwtDUp7Lwwakk1UyFd95XeRNcmM9Lkbwja5W8BU\n/wHaD/YMKH53EsU0H7asfEwJD8k3hdi+IYPiMWsJ8+bT78698EJGcMzSbLSV\n1L+eChjLEdoyJZaFGFj+nj8GkJQ1TDnOkuW102tlETu21ZQvlZaTCG8tXL7x\nUBT+5d9MR6C7iDoPqH5lMJA4Jh3c1OqjerJC8CBz3gV8WNVm6borlgURqKZJ\nG86ct4s1XJ2fvvI7l8dgXbo52BFaE43pBj4pVlVSCCaXrt54MNGj8UkZL2hL\n9CRSjo3kdYUvb7STsmqWqfoaTyJu9epG/+Q7cLaQaBTBIwWwnhePtubELwlL\n9rDr8PcjlFLENBVY73/tAnO1VzpsXH21NNmuLduOjie9FvwpCZRt4JYzJxzN\nchEFeRqMZHTMJ6esDZdtPWwL/7ySDhEctioYuixKKyaF0a9zPdh2t/GFz7qg\npllOk2p/Z371y4CV3AegIYHDve5gEuTXSLWurOUJ7Xtj4Ocvn4ru9HM+T1av\ngi2J9uVXK+HZkN6WOPvtv+ADlvsBT/nAYG3v2BOdfd4On3UBXW9FP9dTntfm\n5vkmBr/rlsrZeZxjTVYV9DQ7tG44uTjp69i5FTBfxuUauw+PfqXP9DzBmNCW\nOixR\r\n=HDW1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGGo6mTnm3Yx3B4ZTdealsERTaeuVZJi4ya9AzpFsHcDAiEAxyokogEdKDrAk9+MNCKuBOACgaDZVJJmtauobDVAPr8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wmq66",
+        "email": "17854196294@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wmq66",
+            "email": "17854196294@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-elementui_1.2.3_1609249670106_0.21513402149884486"
+    },
+    "_hasShrinkwrap": false
+}

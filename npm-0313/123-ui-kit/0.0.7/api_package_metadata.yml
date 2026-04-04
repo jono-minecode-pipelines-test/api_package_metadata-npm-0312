@@ -1,0 +1,74 @@
+{
+    "name": "123-ui-kit",
+    "private": false,
+    "version": "0.0.7",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.esm.js",
+            "require": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.21.0",
+        "@types/node": "^22.13.9",
+        "@types/react": "^19.0.10",
+        "@types/react-dom": "^19.0.4",
+        "@vitejs/plugin-react": "^4.3.4",
+        "eslint": "^9.21.0",
+        "eslint-plugin-react-hooks": "^5.1.0",
+        "eslint-plugin-react-refresh": "^0.4.19",
+        "glob": "^11.0.1",
+        "globals": "^15.15.0",
+        "rollup": "^4.34.9",
+        "typescript": "~5.7.2",
+        "typescript-eslint": "^8.24.1",
+        "vite": "^6.2.0",
+        "vite-plugin-dts": "^4.5.3"
+    },
+    "_id": "123-ui-kit@0.0.7",
+    "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+    "_nodeVersion": "20.17.0",
+    "_npmVersion": "11.1.0",
+    "dist": {
+        "integrity": "sha512-Zhu9/bFahZ+MzbCl+RVjvnIrYMeliusfXBdBx6dVAgmAFsJeHHxlIw2rdrRMm4Bv9iWP8tCNQWV1PWHWcsrKfA==",
+        "shasum": "b334d97aa01f807b9eacc5246ec02df80d98a561",
+        "tarball": "https://registry.npmjs.org/123-ui-kit/-/123-ui-kit-0.0.7.tgz",
+        "fileCount": 7,
+        "unpackedSize": 31386,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIChyoKIpqYClVUZKNK/z39Rie4qP6+FFDg5tJT7O3U9UAiEA7WO4xsLIRIhJyeQw74CTWDijdG4WPFqss16GJkYWAt0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "2peex",
+        "email": "dmitrykomarovdev@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "2peex",
+            "email": "dmitrykomarovdev@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/123-ui-kit_0.0.7_1741246872016_0.6643134110331961"
+    },
+    "_hasShrinkwrap": false
+}
