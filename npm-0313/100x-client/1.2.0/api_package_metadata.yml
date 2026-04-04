@@ -1,0 +1,87 @@
+{
+    "name": "100x-client",
+    "version": "1.2.0",
+    "keywords": [
+        "100x",
+        "api",
+        "crypto",
+        "cryptocurrency",
+        "dex",
+        "exchange",
+        "EVM",
+        "orderbook",
+        "perps",
+        "rest",
+        "trading"
+    ],
+    "author": {
+        "url": "https://100x.finance/",
+        "name": "Tim Dunphy",
+        "email": "tim@rysk.finance"
+    },
+    "license": "MIT",
+    "_id": "100x-client@1.2.0",
+    "contributors": [
+        {
+            "name": "Tim Dunphy",
+            "email": "tim@rysk.finance"
+        }
+    ],
+    "homepage": "https://100x.finance/",
+    "bugs": {
+        "url": "https://github.com/MeanBoyCousin/100xClient/issues"
+    },
+    "dist": {
+        "shasum": "56bac4ea4734f8a13f80184278b1be48b6f66533",
+        "tarball": "https://registry.npmjs.org/100x-client/-/100x-client-1.2.0.tgz",
+        "fileCount": 10,
+        "integrity": "sha512-+cWSx7okSMoSJXRPMuw4qJnuXDymtjhQjiVjJITz4u4Geq2sPXUmjn/DJgmiYm8alUmeJSpGhUvZAIHsWEq1Sg==",
+        "signatures": [
+            {
+                "sig": "MEUCIBA4gs5mSLZry4DFbeDdlm7771Snk6MfqbhVNj9A6Vu+AiEA3l0xcLjr39w1oGqCOL4TtdRkyGFfMD+j1fhq2BzWmjU=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 77804
+    },
+    "main": "./lib/index.js",
+    "type": "module",
+    "types": "./lib/index.d.ts",
+    "module": "./lib/index.js",
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "exports": {
+        ".": {
+            "types": "./lib/index.d.ts",
+            "import": "./lib/index.js"
+        },
+        "./enums": {
+            "types": "./lib/enums.d.ts",
+            "import": "./lib/enums.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "_npmUser": {
+        "name": "meanboycousin",
+        "email": "timothy.dunphy@gmail.com"
+    },
+    "repository": {
+        "url": "https://github.com/MeanBoyCousin/100xClient.git",
+        "type": "git"
+    },
+    "description": "A TypesScript SDK for the 100x exchange API.",
+    "directories": {},
+    "licenseText": "MIT License\n\nCopyright (c) 2024 Tim Dunphy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "dependencies": {
+        "pino": "^8.19.0",
+        "viem": "^2.9.9",
+        "pino-pretty": "^11.0.0"
+    },
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/100x-client_1.2.0_1719398275593_0.26499473599308043",
+        "host": "s3://npm-registry-packages"
+    },
+    "deprecated": "Package no longer supported. Contact Support at https://www.npmjs.com/support for more info."
+}

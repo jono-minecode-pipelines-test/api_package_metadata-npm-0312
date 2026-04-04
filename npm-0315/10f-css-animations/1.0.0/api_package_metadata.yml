@@ -1,0 +1,58 @@
+{
+    "name": "10f-css-animations",
+    "version": "1.0.0",
+    "description": "Simple and fancy css animations for your projects",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Sam10F/10f-css-animations.git"
+    },
+    "keywords": [
+        "CSS",
+        "animations"
+    ],
+    "author": {
+        "name": "samuel10f"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Sam10F/10f-css-animations/issues"
+    },
+    "homepage": "https://github.com/Sam10F/10f-css-animations#readme",
+    "_id": "10f-css-animations@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-AJervj4Ym65BU1VOgao8zwgWKqzFeZU7jPvqbxDgTC/OWVQtaqxoJwjl7pIdJCAewzfR1dCfXr2C4N6PoSVjag==",
+        "shasum": "d35160e118fb4ea1e90198ec3e4a2233e7485c0e",
+        "tarball": "https://registry.npmjs.org/10f-css-animations/-/10f-css-animations-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 726,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJguf8sCRA9TVsSAnZWagAAFGkP/3LDqtB5YqkBwzMQaHQX\nk4EvTkw1+rvyyA8FFF8pyDIjt1+HEq5DYEC5u0r+18iI/PLOaOXlgEv96qCk\nFmKyYXz/Xfcr6txDnCwICYuCtEy/iGqjrtjVmhW/77hXPwckZZR/fEtCRlGy\nOEnsNGpCH/7M+KYds62/mMdPXjccbRt5ZkMk0m41EhMp2DBvEFWsP6yEV+V0\nfM62TwjagckeX4os4zgxavVddHDs6xDhHlmio8aRPH6mvyb6qX4W5iLlblGR\nbxIFvp60oQSUEf/gXv1KusQ5lmJCLJrQ8NdqNVzM3kUVVGPElZlZr7DtTyPx\nS0eA2587l3MpdZ/U5uUUjAsZNZDtNVc4bUejOMoir1wj7kVKaAFbyN0Uu2Ie\nHg14QioobxRKaknJnJSz64J0YPw2AeOP0v1GSjBjlQuLLatTGh+9evn+w3BU\nCQvaSF+VLw1MD+LeSK6xLMVUiVsyp0mJ07OEWj3w8UZAjZCcAfPgs9x8Big2\nQB7NUqPkgP6zNJ6tR4nuEQftWiKeavMccAEfETAvz/3dqQljZqRaMbUIMSLZ\nweioTP3OtOfQM6dGvjBDFu2baGRwVA5uS2uCFLMpNCz8mPvHbR7HrBy1pRup\nLxulReSVYyKEXQbH94qFjBqHbXcMpRz6T/eluev6ERfx2yVq+PcNDhmCcGcT\nSa8W\r\n=eerR\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCUd+vqwI1ly5NHhWVRzHBK52DYCaKfHa3w38S1YHiUFQIgeNhVKnePCcu5cVdFWR4qx19eWkdEgqGyfcpkstM4GZI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "samuel10f",
+        "email": "samueldf7994@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "samuel10f",
+            "email": "samueldf7994@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10f-css-animations_1.0.0_1622802220720_0.7096178560420161"
+    },
+    "_hasShrinkwrap": false
+}

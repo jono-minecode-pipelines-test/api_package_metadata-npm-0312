@@ -1,0 +1,65 @@
+{
+    "name": "100notes-dispatcher",
+    "version": "0.1.0",
+    "license": "Apache-2.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/100notes/dispatcher.git"
+    },
+    "author": {
+        "name": "David Sobreira Gouvea",
+        "email": "david.sobreira.gouvea@gmail.com"
+    },
+    "contributors": [
+        {
+            "name": "David Sobreira Gouvea",
+            "email": "david.sobreira.gouvea@gmail.com"
+        }
+    ],
+    "devDependencies": {
+        "coveralls": "^2.11.16",
+        "jest": "^19.0.2"
+    },
+    "dependencies": {},
+    "scripts": {
+        "test": "jest --coverage && cat ./coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js",
+        "test:watch": "jest --watch",
+        "coverage": "jest --coverage"
+    },
+    "gitHead": "ad2f4c57a84945ae929247892a3ef9878caefa86",
+    "description": "Javascript Event Dispatcher",
+    "bugs": {
+        "url": "https://github.com/100notes/dispatcher/issues"
+    },
+    "homepage": "https://github.com/100notes/dispatcher#readme",
+    "_id": "100notes-dispatcher@0.1.0",
+    "_shasum": "844f83d103e5f309e2ca116165f62fa822dddcd9",
+    "_from": ".",
+    "_npmVersion": "4.1.2",
+    "_nodeVersion": "7.5.0",
+    "_npmUser": {
+        "name": "100notes",
+        "email": "100notesdev@gmail.com"
+    },
+    "dist": {
+        "shasum": "844f83d103e5f309e2ca116165f62fa822dddcd9",
+        "tarball": "https://registry.npmjs.org/100notes-dispatcher/-/100notes-dispatcher-0.1.0.tgz",
+        "integrity": "sha512-/FqZSNJzUgNcNBw1foItzJu4D8e4c0l55jSdv+URN1Kf/7qho6NMmcPgn5TTb0w4o8/Lvuh5/CZXlDAimcrkGQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCsnyJ1n9fzKn034bKstBUXBKo0qIb9tvtpg8huJIqvhAIhAJWOwWC+NseiI+nBUKsRjuMA7ozrApSiPGyuwHTMEFeQ"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "100notes",
+            "email": "100notesdev@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/100notes-dispatcher-0.1.0.tgz_1489282432359_0.2180918394587934"
+    }
+}

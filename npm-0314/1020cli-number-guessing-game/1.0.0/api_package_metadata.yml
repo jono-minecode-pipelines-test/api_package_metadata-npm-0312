@@ -1,0 +1,115 @@
+{
+    "name": "1020cli-number-guessing-game",
+    "version": "1.0.0",
+    "description": "this is a cli based numbers guessings game",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1020cli-number-guessing-game": "index.js"
+    },
+    "dependencies": {
+        "ansi-escapes": "^4.3.2",
+        "ansi-regex": "^5.0.1",
+        "ansi-styles": "^4.3.0",
+        "base64-js": "^1.5.1",
+        "bl": "^4.1.0",
+        "buffer": "^5.7.1",
+        "call-bind": "^1.0.7",
+        "chalk": "^5.3.0",
+        "chardet": "^0.7.0",
+        "cli-cursor": "^3.1.0",
+        "cli-spinners": "^2.9.2",
+        "cli-width": "^4.1.0",
+        "clone": "^1.0.4",
+        "color-convert": "^2.0.1",
+        "color-name": "^1.1.4",
+        "defaults": "^1.0.4",
+        "define-data-property": "^1.1.4",
+        "emoji-regex": "^8.0.0",
+        "es-define-property": "^1.0.0",
+        "es-errors": "^1.3.0",
+        "escape-string-regexp": "^1.0.5",
+        "external-editor": "^3.1.0",
+        "figures": "^3.2.0",
+        "function-bind": "^1.1.2",
+        "get-intrinsic": "^1.2.4",
+        "gopd": "^1.0.1",
+        "has-flag": "^4.0.0",
+        "has-property-descriptors": "^1.0.2",
+        "has-proto": "^1.0.3",
+        "has-symbols": "^1.0.3",
+        "hasown": "^2.0.2",
+        "iconv-lite": "^0.4.24",
+        "ieee754": "^1.2.1",
+        "inherits": "^2.0.4",
+        "inquirer": "^9.2.16",
+        "is-fullwidth-code-point": "^3.0.0",
+        "is-interactive": "^1.0.0",
+        "is-unicode-supported": "^0.1.0",
+        "lodash": "^4.17.21",
+        "log-symbols": "^4.1.0",
+        "mimic-fn": "^2.1.0",
+        "mute-stream": "^1.0.0",
+        "onetime": "^5.1.2",
+        "ora": "^5.4.1",
+        "os-tmpdir": "^1.0.2",
+        "readable-stream": "^3.6.2",
+        "restore-cursor": "^3.1.0",
+        "run-async": "^3.0.0",
+        "rxjs": "^7.8.1",
+        "safe-buffer": "^5.2.1",
+        "safer-buffer": "^2.1.2",
+        "set-function-length": "^1.2.2",
+        "signal-exit": "^3.0.7",
+        "string-width": "^4.2.3",
+        "string_decoder": "^1.3.0",
+        "strip-ansi": "^6.0.1",
+        "supports-color": "^7.2.0",
+        "tmp": "^0.0.33",
+        "tslib": "^2.6.2",
+        "type-fest": "^0.21.3",
+        "undici-types": "^5.26.5",
+        "util-deprecate": "^1.0.2",
+        "wcwidth": "^1.0.1",
+        "wrap-ansi": "^6.2.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1020cli-number-guessing-game@1.0.0",
+    "gitHead": "6489afe67cab545e4708020e66d484aba9d77287",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-KaIlkbSeR0m/FBR2y0mTHbjRB478sr3fFz5oY6wcAAtYypdAWq2SDYv41ofXMLDeOFbSqZo2xKlZMWx6xVTlqg==",
+        "shasum": "a61977ee48e6358fa7fb16d20eb9a655e4373f5a",
+        "tarball": "https://registry.npmjs.org/1020cli-number-guessing-game/-/1020cli-number-guessing-game-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 15558,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGNaa1+zlh81vrJofVGGyNzdQ2Ek534KdLJLzucS4RDGAiEA4EruHigjR4IMW/YwSN3PGMbcI3z6pleSEA5fgPbXtG0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rafiqkhan",
+        "email": "rk1555612@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rafiqkhan",
+            "email": "rk1555612@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1020cli-number-guessing-game_1.0.0_1711489499190_0.20814577843805848"
+    },
+    "_hasShrinkwrap": false
+}
