@@ -1,0 +1,47 @@
+{
+    "name": "03-custom",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "7.24.1",
+    "dist": {
+        "integrity": "sha512-OA+S/rqrU3p49iQ28Tnlpc9lQ0MnqzVrRW7v6tDIdpbJZQqi5WxVUBS85OgqUcaTEdczdWm9rfpH4N/6yzbanQ==",
+        "shasum": "a68b33a11ec7a8191a4e3f93f39b2b21afaf59d6",
+        "tarball": "https://registry.npmjs.org/03-custom/-/03-custom-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 382,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD268J7ihRRFe30b/BEDQioiAbCbK305x95M/F4e7GimwIgEzed4qlYYX/Bxr73rSVGaZWJDuvvYskSVbYht//cmEo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "massuo",
+        "email": "1770208678@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "massuo",
+            "email": "1770208678@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom_1.0.0_1636770059451_0.16841551287625633"
+    },
+    "_hasShrinkwrap": false
+}

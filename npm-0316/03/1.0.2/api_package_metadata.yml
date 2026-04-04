@@ -1,0 +1,40 @@
+{
+    "name": "03",
+    "version": "1.0.2",
+    "description": "",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "03@1.0.2",
+    "_shasum": "ba0ca59700cab749d984d2a9c3838f2f7c89ae10",
+    "_from": ".",
+    "_npmVersion": "2.14.12",
+    "_nodeVersion": "4.3.1",
+    "_npmUser": {
+        "name": "kathir",
+        "email": "a.b@c.com"
+    },
+    "dist": {
+        "shasum": "ba0ca59700cab749d984d2a9c3838f2f7c89ae10",
+        "tarball": "https://registry.npmjs.org/03/-/03-1.0.2.tgz",
+        "integrity": "sha512-qlyLiofhfCir5SzKOM665sH0BMzA/lS++gqAQuMxI0DKdE5udUsavpaZL6XK+JqLI7XNY8hGJVkCfuqJxRXztQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCXYUl91o+n5RayLwVDQQ0rFcqS3a3FTYcXFFg/xs9MQAIhAPcAyoW34D4+tgq3ocXna2Vm5fOnwAM4shjgUanpvWhy"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "kathir",
+            "email": "a.b@c.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/03-1.0.2.tgz_1457880665883_0.6337062176316977"
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "name": "01_01_node_moment_practice_ray",
+    "version": "1.0.0",
+    "description": "Show time in human-readable format",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ray Choi"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "moment": "^2.18.1"
+    },
+    "_id": "01_01_node_moment_practice_ray@1.0.0",
+    "_shasum": "c74c50b44ea0398647fb89589d53a6d3ad847c9f",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.11.1",
+    "_npmUser": {
+        "name": "raybchoi",
+        "email": "raybchoi@gmail.com"
+    },
+    "dist": {
+        "shasum": "c74c50b44ea0398647fb89589d53a6d3ad847c9f",
+        "tarball": "https://registry.npmjs.org/01_01_node_moment_practice_ray/-/01_01_node_moment_practice_ray-1.0.0.tgz",
+        "integrity": "sha512-mMjs0qtATytRrdCkJQTcp++t4Ou+tQgyLsm7J26c/P2VdRhvEx4LW5Kpt2Rfd1L4pXalmSg8G09TlQagcoMHuQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDczl4abn3nXAL/FD99VMwerEnZfe5B6/1j5iM6s7ujCAIhAMZQXsfLNy31NmhhF36Yynj144bkRFZAWzH5rEyoQhft"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "raybchoi",
+            "email": "raybchoi@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_01_node_moment_practice_ray-1.0.0.tgz_1503937870869_0.8075883782003075"
+    }
+}

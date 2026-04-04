@@ -1,0 +1,48 @@
+{
+    "name": "03-customok",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-customok@1.0.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "8.6.0",
+    "dist": {
+        "integrity": "sha512-TSwbYH4OUX8llHbmDPEx5H69ofRASiCgw6IhcuYVYpYllFp7RKJ3GjiGNPBx0L4pji1sjThvns1DgqblZAFtIA==",
+        "shasum": "9a2dfb1b447c0a4d845849831d17112e191b2f4c",
+        "tarball": "https://registry.npmjs.org/03-customok/-/03-customok-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 611,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEeGenyRCZLCiVLY7C/Gq7wyFC1Oe+uJAcOY+idNyda5AiA8lNEWUF5QKqzvFFLQ6E41qJ+cQwrNem22JZAKWAzmnw=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiTXZRACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqR9A//QJJSeoMZfSiF7bD1QXVqtjmF5rOJlHF+chrbbx6KxUcatcAV\r\nZec8aEsfh94exOVd0feb/tZllm4bJI1iKyEvXKE+sPTol7dnrco826qJnmzq\r\n9w65e5++iPbTDaU9P3F8on7J41DmiiXT7dP14F4jIm/WW5kYfddWwMQRicS6\r\nlCiVyUolLYGOcrs+1R/7yRsnGLlsrkpvqASmhx6CmEepRNMloQwQxCHIUbhg\r\nHYAfoYtINDHPy2Xsclq/X3p9vFnJquzLOrpKhjChnS3mpy30FWkXwbVRTKiD\r\nt4wi54oehgrV6L2MYE539c5I0IP/5Lz0IcDrIYwZdzAqTtaiR+C2XK+OeLXA\r\nfRWrGyhgfzjQQQVQ2RCLNXxgsnwpspGgd4gEtPu+3EHL+hlBxR5PkOT6L0Q8\r\njdgc0GczJHIceEBdbsKLbWpd/zhV0eijr13c1tOLSfZ9DhGDTJOE1U3lz0t1\r\nwwEePAZ70vR5DoMevg70h2LnMq68xlr095FWN5TWUwHRiXoj0fpben46XaWi\r\n0trZomRZu58vSfUHoemKAquqq1qqjAdehvE1NTz6M1nM4PEW2E8fTSXdnpKw\r\nm//T4gO4LTOxD2bUd1Mw0MYE6rH9HJdgFEcDnOEX5diEG7aevP/0PNEPy1Z0\r\nSJD/1ufyhEmDMuQUxPz998izhzozC7lzCQo=\r\n=g8dJ\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "indexsman",
+        "email": "331718010@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "indexsman",
+            "email": "331718010@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-customok_1.0.0_1649243729074_0.14204495058113809"
+    },
+    "_hasShrinkwrap": false
+}

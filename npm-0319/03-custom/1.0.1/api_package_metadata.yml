@@ -1,0 +1,48 @@
+{
+    "name": "03-custom",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom@1.0.1",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "7.24.1",
+    "dist": {
+        "integrity": "sha512-fcgVzj44JOegKN8JIsjI4simyEdVTtMrv0OHiECFeUGMufDYfnLsZFaWhOqdbfyt7e5sXkP2MAkDUb/zXNUICw==",
+        "shasum": "b30c77fb56d46d18bc10c8f3273fe6a6cfb1d3e6",
+        "tarball": "https://registry.npmjs.org/03-custom/-/03-custom-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 382,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhudWVCRA9TVsSAnZWagAABIQP/RNNOTp2xKFnQTu8oxoU\nE0Pm2oERXFDjai0LWWMiXnkXD+gIhZJyPp/1fP7rsBwj53/FIz/GXMRsxVQX\nExS0GmCUwi38Uabye3VF+58dfY+KDtvKm1DrmgF9X8OU39T29USxLn4J91od\nDwSaEufblq3pmg/l0Vc4KnWmbq7Yur0JbdAMkybXWGeAd3gz7h6o+5a2tRNW\n6aK0WSZrpFuz1aud2wkuoSz8y3MJUdi+K8BmtBSoa3AyY+9TywfMH4hqhu9i\n/RqgfsQTNimUL4Cc9kuTnu0cbVgTrqX8wMVEsP6fmbQNTif1naLqoX1Lrrnd\npBKEMlyhmJd3Jww6E+6Lf/l5ZDIVI46iTHBtn68p8JT+3NKqfBElLWY8ghmY\nywQwL7Fxz3LfVAtrqjmXlqx0hSBdlVpj2dTtSqhUjCCjewCxc4Le+kCWhHoI\n7vxZjIfbzLziB4UuUY6OrVKPR1WRqFbxUP0gJvXufLZK9UUkrN7D0ZgoHLTu\naV6gSy5V6mb1qDLtP35PPcFL0QJWno7N4HehTw4PaeVTLLV6BeGkKwzbdcQN\nKQHzxFTm22Q9noXn05LfAn+42Et3jy+AjLc1tHYrdq0pKthsq5jbSdr0fBSn\nlVrfDtM5BSEcwejiN0eFkdAGfGsHXHmv2dRYPxfyGqmi/GO/z6ESchHY4yV3\ngwc+\r\n=a5nD\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIC0OPQeJLMHiTWvF3LxjzKVBlUoSaJOgTnM0XHvBdSIuAiEA/wWUINJoMPTYenV0vEUo5eiXYjdqDwEwRYF6/6H2l2w="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "massuo",
+        "email": "1770208678@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "massuo",
+            "email": "1770208678@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom_1.0.1_1636770532540_0.008872710334298706"
+    },
+    "_hasShrinkwrap": false
+}

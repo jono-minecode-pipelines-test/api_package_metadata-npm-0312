@@ -1,0 +1,46 @@
+{
+    "name": "02_myhello",
+    "version": "1.0.0",
+    "description": "ahhhh",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "r-r"
+    },
+    "license": "ISC",
+    "_id": "02_myhello@1.0.0",
+    "_nodeVersion": "18.16.0",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-+VTIWlMGjtJSV8r+/77vZjr5bkpWo0NMhcrc6QzIKiSJnPjGiOxxqGnI869vkOrdYv4lTtrd9ZU8pEnM2RAZoQ==",
+        "shasum": "bf720b8ddbb3567e1e2b01119364a6bfd9311669",
+        "tarball": "https://registry.npmjs.org/02_myhello/-/02_myhello-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 345,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDWSdpRh2ZB2G3EHRPQ9JDzdDgVejzPabDgS5mNBeZlTAiEAl9GLY1M2lWXAS7gsWhhp7yI9J32cL8PXh7dawbWhloI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "r-r",
+        "email": "1390743999@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "r-r",
+            "email": "1390743999@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02_myhello_1.0.0_1686711617942_0.5507760354394089"
+    },
+    "_hasShrinkwrap": false
+}
