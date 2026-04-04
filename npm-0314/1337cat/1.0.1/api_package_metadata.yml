@@ -1,0 +1,74 @@
+{
+    "name": "1337cat",
+    "version": "1.0.1",
+    "description": "Writeable stream that concatenates all the data as 1337sp34k and calls a callback with the result.",
+    "keywords": [
+        "l33tsp34k",
+        "leetspeek",
+        "leet-speak",
+        "leetspeak",
+        "stream",
+        "l33tsp34k-stream",
+        "concat",
+        "concatenate",
+        "133tcat",
+        "cat",
+        "1337"
+    ],
+    "main": "index.js",
+    "scripts": {
+        "test": "tape test/test.js"
+    },
+    "author": {
+        "name": "Jacob Burden",
+        "email": "Jacob.JW.Burden@gmail.com"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "concat-stream": "^1.5.1",
+        "l33tsp34k-stream": "^1.0.3",
+        "pumpify": "^1.3.4"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/jekrb/1337cat.git"
+    },
+    "homepage": "https://github.com/jekrb/1337cat",
+    "devDependencies": {
+        "tape": "^4.4.0"
+    },
+    "gitHead": "696e9f7e31a7eaee89ff761637b331a2aed231e3",
+    "bugs": {
+        "url": "https://github.com/jekrb/1337cat/issues"
+    },
+    "_id": "1337cat@1.0.1",
+    "_shasum": "a26f180ed7a898da680f8f0b02511d7161e990db",
+    "_from": ".",
+    "_npmVersion": "3.7.3",
+    "_nodeVersion": "5.6.0",
+    "_npmUser": {
+        "name": "jekrb",
+        "email": "Jacob.JW.Burden@gmail.com"
+    },
+    "dist": {
+        "shasum": "a26f180ed7a898da680f8f0b02511d7161e990db",
+        "tarball": "https://registry.npmjs.org/1337cat/-/1337cat-1.0.1.tgz",
+        "integrity": "sha512-cu2su4O7k+7KrZsReukNZsYuEK9qQwzFydMWUQiFjg/xegl8PPCJyQiAGqFdXOL7kL+fWiHgTdVF+AIyLGjiXA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDhnump3Z+N78Mi+Uh1XzFhE99Bf6fwwLkyrkZJ4S3zEwIhAIDr43lbyZxe2oyANstI23mjtqZ0vBame2+kbgp9QvG7"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jekrb",
+            "email": "Jacob.JW.Burden@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-5-east.internal.npmjs.com",
+        "tmp": "tmp/1337cat-1.0.1.tgz_1456288355527_0.8939716157037765"
+    }
+}

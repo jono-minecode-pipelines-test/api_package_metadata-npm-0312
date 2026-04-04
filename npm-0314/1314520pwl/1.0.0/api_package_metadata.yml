@@ -1,0 +1,43 @@
+{
+    "name": "1314520pwl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "a.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1314520pwl@1.0.0",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "8.11.3",
+    "_npmUser": {
+        "name": "1314520pwl",
+        "email": "2505848415@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-WTtzgUVoSxfCwYnla2rrPHvxqfExjMWssaiV424+JhzZsBbxPxW1TEqFs6FiCY/F+5shwo4FQju4PxD0g7mynQ==",
+        "shasum": "89a44dc26211f5130f029353a9f9198cfb9d3d15",
+        "tarball": "https://registry.npmjs.org/1314520pwl/-/1314520pwl-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 283,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGL/RYjQYygkuTEcvuiC+b2mtIxYZedJpsvwCTgYbsVhAiAlotDNKHdo00PLpKhCme1+P1i3IT8wdcmK80qSX38jCA=="
+            }
+        ]
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "1314520pwl",
+            "email": "2505848415@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1314520pwl_1.0.0_1710789365387_0.5090251773796783"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,85 @@
+{
+    "name": "12factor-dotenv",
+    "version": "0.1.3",
+    "description": "Include dotenv files in relative path tree, and parse with 12factor config",
+    "main": "lib/Schema.js",
+    "homepage": "https://github.com/electblake/node-12factor-dotenv",
+    "scripts": {
+        "test": "mocha"
+    },
+    "keywords": [
+        "config",
+        "env",
+        "environment",
+        "12factor",
+        "process",
+        "file",
+        "files",
+        ".env",
+        "process.env",
+        "parse",
+        "load",
+        "export",
+        "exports"
+    ],
+    "author": {
+        "name": "electblake",
+        "email": "electblake@gmail.com",
+        "url": "http://twitter.com/electblake"
+    },
+    "maintainers": [
+        {
+            "name": "electblake",
+            "email": "electblake@gmail.com"
+        }
+    ],
+    "engines": {
+        "node": ">= 0.8.0"
+    },
+    "licenses": [
+        {
+            "type": "MIT",
+            "url": "https://github.com/electblake/node-12factor-dotenv/blob/LICENSE"
+        }
+    ],
+    "bugs": {
+        "url": "https://github.com/electblake/node-12factor-dotenv/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/electblake/node-12factor-dotenv.git"
+    },
+    "dependencies": {
+        "12factor-config": "^1.0.0",
+        "node-env-file": "^0.1.7"
+    },
+    "devDependencies": {
+        "chai": "^2.2.0",
+        "gulp": "^3.8.11",
+        "gulp-mocha": "^2.0.1",
+        "gulp-watch": "^4.2.4",
+        "lodash": "^3.6.0",
+        "mocha": "^2.2.4"
+    },
+    "gitHead": "048fb24fd6c909b9dccd333088ffd6a1eefbcd3b",
+    "_id": "12factor-dotenv@0.1.3",
+    "_shasum": "03322cd1d9b5fc6f469f33baf8c00d1e5d28c962",
+    "_from": ".",
+    "_npmVersion": "2.7.6",
+    "_nodeVersion": "0.10.36",
+    "_npmUser": {
+        "name": "electblake",
+        "email": "electblake@gmail.com"
+    },
+    "dist": {
+        "shasum": "03322cd1d9b5fc6f469f33baf8c00d1e5d28c962",
+        "tarball": "https://registry.npmjs.org/12factor-dotenv/-/12factor-dotenv-0.1.3.tgz",
+        "integrity": "sha512-uJx+3KWwJL0NHrmbr+MynFnrjh5HzvJ+VmaPaTltcyaiC4FB4tJVpnyNksJFNdgeMKMehJF7axMlfnZLs8Rsew==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDHXfKNko5AJ/nzqoWFAWcW7enHF1mqcgyWVBwjEzc1tgIgUlPYBeluca+45S+dqiru9EdMsv8/U4mSB/jNWIIHFSI="
+            }
+        ]
+    }
+}

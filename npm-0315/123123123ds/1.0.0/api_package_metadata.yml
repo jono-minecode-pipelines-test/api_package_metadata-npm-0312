@@ -1,0 +1,45 @@
+{
+    "name": "123123123ds",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "123123123ds@1.0.0",
+    "_nodeVersion": "12.4.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-Ya5PpkT5vpr3DAFYbprGHHroUIf7DW55SngnPxBb0iUdBaA6OydXVRf+mC0YvFp6OQJYk1r0kQ75Sj43JpJWcg==",
+        "shasum": "15da21df033b1e42669dc7c93d3ac1493a93d47e",
+        "tarball": "https://registry.npmjs.org/123123123ds/-/123123123ds-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 225,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdjsX9CRA9TVsSAnZWagAAohUP/RcvjyokTTqqmZp0fV3V\nBVYNGKJOury3i9joPcWvdml5kgIlow7Miw0KBIVRQfvzva98JHBic8cZezNg\n7wsoXPc5me07dqIrnCRjgnLPbAHoRlgBYdXFxy5UUoLGf2znR9NhnkZiJxKT\niuU9bqy0nej8xjKIMKDVM/DyfjyvpMeWuIwHmzHCeufoeqePQGHYTEzVjbOA\nm//+RXhQ8D4ICqSHZzUA+VA1XYZjhQDqPB6DiqDUpwjwJUN1ezHZT22QdnsH\n6yG+3Efv4TDV9gpDrrMTsfLVdMbeVJYcidwiplDJM12oTRRgRm/QWtZC32WQ\njzkh2xEk568wC1h8l/o/TtDNArr6wlJm67+IxGyMz6xFFvwYm1TS5XEC6UFf\nyeR+8Rdwk88c6TndYa5vnpuF9QqvaW5w1NJZx4nT+hMOPT2dI3b+9hddvVB5\n74A8wEBm6R6DWauIVKH5LTJEyq6BFZojKvbNH5rNJcwe+RVyrahqm6Ft6c7Z\n27E1uj/vLXNE3uRp1bKS1j5viUVKXsKL1qYCHZnLKwJzsRngNeXt+Ca0y5q6\nAWA0M54dVixmempP2vnotmdhUYLrru54MJh3pZvoyS2EsZ99XtE1o9vwsMaN\nBRA1luN84B+nvpnD8OP+ka8F4UrLdQ1uuWt/UnO9DzPbIlyYzuG34YCsrlzo\nUn66\r\n=hEjQ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGgPW+jzPxqbpWNy2uNA4uqOZZZzajQ+Ym+00+xOSRLrAiBgm35r41ZQWyuxNPrjf8eHC7FokoH/FFMLqUUoqkKPYQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "chenduxiu",
+            "email": "2744014659@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "chenduxiu",
+        "email": "2744014659@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123123123ds_1.0.0_1569637884320_0.8442344406335449"
+    },
+    "_hasShrinkwrap": false
+}

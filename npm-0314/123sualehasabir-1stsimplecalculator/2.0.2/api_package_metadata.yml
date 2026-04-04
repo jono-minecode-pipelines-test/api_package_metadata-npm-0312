@@ -1,0 +1,55 @@
+{
+    "name": "123sualehasabir-1stsimplecalculator",
+    "version": "2.0.2",
+    "description": "A simple calculator by using Typescript, node.js and inquirer",
+    "main": "calc.js",
+    "type": "module",
+    "bin": {
+        "123sualehasabir-1stsimplecalculator": "calc.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Sualeha Khan"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123sualehasabir-1stsimplecalculator@2.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-Efou+FOrBVZjE3mQX8l2naic/FgDA34hLG2sna0S38kz0aw2GbQWXSwvi8d3r2BP444q3mt6kpVW3csqcgQOjg==",
+        "shasum": "00cfbab20ccaf43363f0a6cfd69aef594fe1943d",
+        "tarball": "https://registry.npmjs.org/123sualehasabir-1stsimplecalculator/-/123sualehasabir-1stsimplecalculator-2.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15876,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD1kjjwtMmuIcbZGD43gBEORhP3PZejU8TFLqvOrD7WjQIhALOxImmOXcT2zy02f2x+fJB6vnVsjRhnC63aTEnXYRet"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "salehakhan",
+        "email": "sualehasabir@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "salehakhan",
+            "email": "sualehasabir@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123sualehasabir-1stsimplecalculator_2.0.2_1711190380601_0.20901641810034466"
+    },
+    "_hasShrinkwrap": false
+}

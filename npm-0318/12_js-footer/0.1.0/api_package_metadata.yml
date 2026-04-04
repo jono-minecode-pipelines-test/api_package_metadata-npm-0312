@@ -1,0 +1,60 @@
+{
+    "name": "12_js-footer",
+    "version": "0.1.0",
+    "description": "My first dynamic footer, for JS applications with an updated year and name.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/sneaky-00-ninja/denmcn-js-footer.git"
+    },
+    "keywords": [
+        "footer"
+    ],
+    "author": {
+        "name": "Dennis McNabb"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/sneaky-00-ninja/denmcn-js-footer/issues"
+    },
+    "homepage": "https://github.com/sneaky-00-ninja/denmcn-js-footer#readme",
+    "dependencies": {
+        "moment": "^2.30.1"
+    },
+    "_id": "12_js-footer@0.1.0",
+    "gitHead": "9b31dfa79b63a5ae059c6f780c0140251923d59f",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-/ywodxDuWTpsbGkIefkIo48mh68vl+9ARzP9KDf1QQ9/uh0Pxg6wbxzgxdNw+H0yH+uwtlRiZzbn5pU4UQCUhQ==",
+        "shasum": "a5ad63f3897931288638482ad596763003744b83",
+        "tarball": "https://registry.npmjs.org/12_js-footer/-/12_js-footer-0.1.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1346,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD/2vtyuz7wP3hdnLXpJBssNJQeYyYbgG1mXDT2g2wpQwIhAPQUMQvDtwWhj9Jc9qgz+DiNhRFcM2XIiYEHgGNMk53o"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sneaky-00-ninja",
+        "email": "denmcn@yahoo.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sneaky-00-ninja",
+            "email": "denmcn@yahoo.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12_js-footer_0.1.0_1711987468983_0.1144141767833402"
+    },
+    "_hasShrinkwrap": false
+}

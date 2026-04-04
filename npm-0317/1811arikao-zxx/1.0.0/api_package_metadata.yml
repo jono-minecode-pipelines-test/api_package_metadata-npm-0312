@@ -1,0 +1,45 @@
+{
+    "name": "1811arikao-zxx",
+    "version": "1.0.0",
+    "main": "arr.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1811arikao-zxx@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-ODSn2GeBiYu8diBOsG3ukHbUT9jwQY1Mdqpjobkrw3bafTVI4UYwtNrvxlOb5Wfq5aHHz/ff9ZA7lJKsoMPRgw==",
+        "shasum": "cd82054814edb16b93e7ddf26a12681355029b2f",
+        "tarball": "https://registry.npmjs.org/1811arikao-zxx/-/1811arikao-zxx-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 636,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf/kPcCRA9TVsSAnZWagAA9nAQAKS80S9Tei2ixEi28BgU\nx7hiYv7IP9H3YbSglr44QAMyhzx7kUrcPkg7I28BQCzurKtPDARXE6v7ROrF\nUJ6q2crG/+IXs78rxA0/5CA9rQmlHXRM65/o2PohylVSm7kqrD2qJD+zew9w\naiB9Bo5oeta5mVzAOQ3I+QSLYP7Dj+XgqTECU2/F0SFA6tKe2WGDZ6+jKBs/\nsVH9ZO2WeipP2wtsanWADT/3vFltnW8/G0j4XqDsrwKqtf4ifO209x98eWYv\nr+bWsHhecW0f1wF5+OTZcYNWoL25oSvwD/75/fT3CGtqBbIQSZ+MaM/yL21X\nI++2VLAEtUCf9Da96OY7qELJqosh1op74QU1+W7Pmmzq7CVdsYRwItPYeZv9\nRWwMF1UOwqEF+kyJNSybAzWi++PoCGHx/1IxWqeptgC942eHug8E+zuErO1N\nJiihitwvU9tSInxbVLOCpa0plmPl41s7WN7XVIR5H2i5stDMpIhBZk6+0pBh\nnM0EJq6H+j0YFmJjPjratcLe+7uzuy/KmSY8zUAc2CpnAkDN0kdcCb4dkSGf\n8HN7L4z1YPQO0hsSqVTH34e3vtyxFfOs1XH1HM+iaSCShUhl5I0SXLFb3+C5\nibOesQHc5ZrDxNwkr6UJ05BYA6hEN+ZxzAKWDS91N8zgHBHB+EYG5sDMvr2h\nRNLk\r\n=y/xf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBXvRUyWJux9FSw2uNiUOSv98ZAsrDxT4bXz2dOHzTJHAiBoFV2gIJ1fpn/BKXUMRxonFI/2J0+vlzQZ2VR52lIxPg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zxx1592700653",
+        "email": "1592700653@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zxx1592700653",
+            "email": "1592700653@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1811arikao-zxx_1.0.0_1610499035877_0.45858979748689"
+    },
+    "_hasShrinkwrap": false
+}

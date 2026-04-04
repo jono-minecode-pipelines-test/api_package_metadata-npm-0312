@@ -1,0 +1,58 @@
+{
+    "name": "12factor-dotenv",
+    "version": "0.0.3",
+    "description": "Include dotenv files in relative path tree, and parse with 12factor config",
+    "main": "lib/config.js",
+    "homepage": "https://github.com/electblake/node-12factor-dotenv",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "electblake",
+        "email": "electblake@gmail.com",
+        "url": "http://twitter.com/electblake"
+    },
+    "license": [
+        {
+            "type": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0"
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/electblake/node-12factor-dotenv.git"
+    },
+    "dependencies": {
+        "12factor-config": "^1.0.0",
+        "node-env-file": "^0.1.7"
+    },
+    "gitHead": "a8289bb4fa9b96cf7b3ea7ea898433ca5f592da9",
+    "bugs": {
+        "url": "https://github.com/electblake/node-12factor-dotenv/issues"
+    },
+    "_id": "12factor-dotenv@0.0.3",
+    "_shasum": "1832eaffbeb538386e55d5756782f8872571b6d9",
+    "_from": ".",
+    "_npmVersion": "1.4.28",
+    "_npmUser": {
+        "name": "electblake",
+        "email": "electblake@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "electblake",
+            "email": "electblake@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "1832eaffbeb538386e55d5756782f8872571b6d9",
+        "tarball": "https://registry.npmjs.org/12factor-dotenv/-/12factor-dotenv-0.0.3.tgz",
+        "integrity": "sha512-xP12kerLhQciOpvaZ+pF/k56C5yTfpg39ULrV4S6W9aJC9I34zfbbhMOpN0sIPHZ87d/907yE8hNrTimUIk4xw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDn3K8pfpaZdiWfw3GDO+KyxZ1VORWzfwTe6ryQ/n5K4AiAREPqWJA36i/dKha3Ngo8JPH91BsPcFDW+1+XytuTvPQ=="
+            }
+        ]
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "name": "1610edg-random",
+    "version": "1.1.0",
+    "description": "random de mensajes",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "javascript",
+        "node",
+        "npm"
+    ],
+    "author": {
+        "name": "Edgar",
+        "email": "edg@mail.com"
+    },
+    "license": "MIT",
+    "bin": {
+        "random-msg": "bin/global.js"
+    },
+    "preferGlobal": true,
+    "gitHead": "e4c9db9b311be3c0b081e1676feacc76bd26a1c2",
+    "_id": "1610edg-random@1.1.0",
+    "_nodeVersion": "12.18.4",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-mjR767MCWNh0YFDie+ov8/VEdY4fqNLaG1EpiUdVU970J2ql1gmInVKfxJ/FbREjkI435vGsnPjbLeaGLGNlkA==",
+        "shasum": "a8e567a9bd92c54ebc48f5adf717927ec356083a",
+        "tarball": "https://registry.npmjs.org/1610edg-random/-/1610edg-random-1.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1281,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfih9gCRA9TVsSAnZWagAAJwcP/1VMGEsd8r7kIucbaZY1\nQDfTwfdvrMQGjW7/wPlMNrYi5qfHPpatYmQi8+yN3PU+ZO9nDR51f4m2bh62\n1/7buyVChBkXB1I9966QLdNunLlxmCZEsn/q4YdKxShjIPd4QptEXq6crf8q\nted6mMy9Gh6CJZ+U767YjuT/5b94/WqceTn3D7558kVBGH1M+8lneXyT82+t\n28DPHRlTWVxjfoVcqmhu6Lk6ZIFyaJ8sucD/3f0bwfdiNJ2uZyUjNPOani1I\neAu9sVSpJXlNMRRiquyvnMk1aDgbAaeZ8H/SrMdmTN1Q7S12v8ctG93PfM68\nes7EAtixqdNl12BZS79dirMMgLe/IQNF/aLVJ63RR9hgcYvW4penKxy5S9X1\nrMiy+9pg+/deu0chtaZD3u+9GrrCo5HUw48+soG9LH7kr4fhutW6Oi5gjBJ5\ndwK8pqF7ZJa74w+ETVwNKlEL/+dMBDpMkM806HrAyIwQf+JP2gnKGLUwSOE0\n8CP1v00pWWm1W12mtm4W1MKGDFvqDfVkxnCs3N+klL7/2pIGeKUhichXNqgN\nrJNef+Bg3L89Z9CpUztGpifSM039R6r/rmw2AH6ZfFp032u2ZQPbaxw/tKCv\n86NncWUIaUIISqCdYf5bNth/jzK1XbbObgcDgD31u27egZ7iyXEr6xssdF+o\nJAOw\r\n=6CWO\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICCyxsMT70m6cE1EPGu1DQjrkXuF0HErdX3sRkZHyeSMAiEA+P1bRPC47QUQ6lZBfq8c/bFaaOsc3bPRs8v4N1YWcqE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "edgosw105",
+            "email": "edgarvj105@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "edgosw105",
+        "email": "edgarvj105@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1610edg-random_1.1.0_1602887520373_0.18943162542512515"
+    },
+    "_hasShrinkwrap": false
+}

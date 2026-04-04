@@ -1,0 +1,54 @@
+{
+    "name": "15-library",
+    "version": "1.1.0",
+    "description": "",
+    "main": "./dist/webpack-numbers.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "html-webpack-plugin": "^5.5.0",
+        "webpack": "^5.75.0",
+        "webpack-cli": "^5.0.0",
+        "webpack-dev-server": "^4.11.1"
+    },
+    "devDependencies": {
+        "loadsh": "^0.0.4"
+    },
+    "_id": "15-library@1.1.0",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.7.0",
+    "dist": {
+        "integrity": "sha512-Os3zPce3l+uWdYMTIpzKuciTLGhzW6BzJ94Pp1/SvXT9okgSC92W1AaxoAIsdXgJT8E2qWrCNlqcfpSHWLemuw==",
+        "shasum": "c392f734cd74ad8a66b9697287c3d8c4eee3efb0",
+        "tarball": "https://registry.npmjs.org/15-library/-/15-library-1.1.0.tgz",
+        "fileCount": 9,
+        "unpackedSize": 572068,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICH/2HGb+DwhhWhIbYukKRhDB0z/KN0APxxoVWpJXha3AiBWuyPs7anVpXLAgoBt1hjB1KUHrVar0r+sSsb0Akx9Pg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjfC9iACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqC8w//U8wci+6LUF9d2cG4cudXBCujsNbGQP+HMxprMAfryTzMIYfo\r\ncsujnID9Ed99ErDa4npjXpQUImaGoOwjqHUK4QppNfT3fvgXIox48WAdgo43\r\n+UV8LK0xr67pjmqBzsNc0egq5YA/RXcRLomZ8PBACt0lL4QarX9AR31K/vqM\r\njLIN9ACrNW5X8v6e8jhYe4s/gy4Asx/RfkC/KKf+8hb3V3xgTrFy5+yO6M34\r\nEuGPLy5a9MsFQ/q30jQYpbzxb9xJcBN5mHE60EsJ9RhrFJboPlJjUcnseE2r\r\nrPtWifo4E+OkQfGe8BVtXRQtvbdClB/xoEK9l4Zzp5/ChGWdNAvBMkvUoQz0\r\nDFtIGNgGWQjUMqNHBIkapvqK6l4mvz07b84QUZrijzY0zmGCwB/uXt8QaeCl\r\naC/HqsGkbN2ZAtbIBHDgM+foQSrZ4IrDpCuDASx4+ynGbUEazqDKSaxSJVv2\r\nAiLSArbp4HGB4s4oFHpd8XLed3d5pwYhLxExq0IhopuUHAijljNUqX9NytE4\r\nGLsrhc7DVgan6NQZCMDu5f8tE6j+HUUKWs4EY3IU/q2L91gYKfUAxbg/hl2v\r\nDXDrhBWTrD6kqDu4UeeTkGWIvhTyBesReFhuiSnDnnuZR/PTlTQNwIZn2lZV\r\nlmEwEs4Pps2/RjjYeykMWR0JODfbZX7tREM=\r\n=xayt\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "liuhonbin1999",
+        "email": "liuhb_15879191083@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liuhonbin1999",
+            "email": "liuhb_15879191083@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15-library_1.1.0_1669082978525_0.7727774122595414"
+    },
+    "_hasShrinkwrap": false
+}

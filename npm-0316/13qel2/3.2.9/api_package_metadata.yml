@@ -1,0 +1,45 @@
+{
+    "name": "13qel2",
+    "version": "3.2.9",
+    "description": "13qel2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "johncampbell88cw"
+    },
+    "license": "ISC",
+    "_id": "13qel2@3.2.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-a0hQTs61fhB/9PNTOH/Y+sgMHecLVY16TWPiRxzpnXFmdYvtTiUgE46RlznI8xOrP4xuybbcYbuC+Zq6yTnVIA==",
+        "shasum": "ba173df1c844e2643e280376d70556a6fc7c1344",
+        "tarball": "https://registry.npmjs.org/13qel2/-/13qel2-3.2.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 871,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIE3cmEnrd4d2VzKyu5HfywhjmBrB2qjQrMtszuk9Yc5pAiARQQrHG8jiyBfVtp27ETx5HWb7BRqg2aqc6LekGHgvAA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "johncampbell88cw",
+        "email": "johncampbell88cw@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "johncampbell88cw",
+            "email": "johncampbell88cw@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/13qel2_3.2.9_1683459390530_0.5442964070985952"
+    },
+    "_hasShrinkwrap": false
+}

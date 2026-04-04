@@ -1,0 +1,46 @@
+{
+    "name": "17_5_1_hw",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Sorry, I don't know JavaScript\" && exit 1"
+    },
+    "author": {
+        "name": "Vladimir Astakhov"
+    },
+    "license": "ISC",
+    "_id": "17_5_1_hw@1.0.0",
+    "_nodeVersion": "15.3.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-0n+3bVqfu9z8RV4PS8e3DcTHOL0kgWQwx5WCPpG1gR0D+pE8jaWxjRRe/z9al+jES2VkmPl+VhOqtpmXNPS4OA==",
+        "shasum": "74c9afa2dda688479a400dabd1bb99eee3220dc5",
+        "tarball": "https://registry.npmjs.org/17_5_1_hw/-/17_5_1_hw-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 228,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfx4x2CRA9TVsSAnZWagAAx/IP/3SwHcPsYIKil75TMxKe\nF9t6zFBtoHAz2kCXNJIqCpLbIuYv9Bp486AYGkzX0EB0P6p3kzK23mvwiexB\nqf5DStKq/eOG72SivsQF04+eUEuoiTNtFZYnlJaAZdosiy+UuFhDCCVoykYp\n4KSQBUUBUXL4c6mxfP9myq/ad7ljuIjFLpvke5JS12ShxV2nNF8av3qXanjt\ngdr/LdTqeP6qojv/4LHQUW+fPYNwk5SpBBxFOUUkiIi1dETOLXx3v/ERmyA6\nS+I6LogYl85dhQyFTSPd7U88Bdibljr4m5ZWeI6GlD8qcij9rf574/kjwSyh\nB15ioiX2NIrMRDaKZ4MlEoLvptS9JAgqvw09iFzgE/DQtu5gv60yKFl+D41T\ngj1zJHzmjINfNh4k5hrA582GbhV79GNjJeawN5LjmX+ELOYr14cI+py3HlFl\nHgcPsZ2lKrHoeYCo80mjDRwqTS2oprs6CMba5Zhg64siZEgpDzgrErhA1wCM\nGinwSd/5pjTbGqz6afxnyH8JqMsSPAkNLHhglMWdnyBtMwDxce/m/3TZQNjJ\nV/cdVkbOxoHufMxV67X2PgCs3fqqRIJ2Axq426buJpXaciwlVX5lop/jjM1T\nqA7rcoH0CaIBeI1xovNSOEXUA2CQ6RkHnSIOWhQLwV4VHR9tqDx6CYR6YeXA\nDgbi\r\n=Dv9j\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQChgCHJVkLtauQ24f+B29XeVXb5LPgqEM57zdZqDvgZsAIgGIFHLmO652d9XB1FcI0HFyq/D7DNG7EqUkoisX80kK8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "vastakhov",
+        "email": "faith66en@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vastakhov",
+            "email": "faith66en@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17_5_1_hw_1.0.0_1606913142177_0.6733234785823108"
+    },
+    "_hasShrinkwrap": false
+}

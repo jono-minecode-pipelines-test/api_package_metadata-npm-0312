@@ -1,0 +1,44 @@
+{
+    "name": "1808wangjingwenzhoukao",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1808wangjingwenzhoukao@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-OYksFZbZnoPQLQd7D72aUhj+A54IMN2x44UTs1i1o46MuYUc8prs70xAwat79R3aog8BMBuVCh/Nyk9Twse10g==",
+        "shasum": "ede97f3b75096d729e1b4a713bfdf53e07e606c4",
+        "tarball": "https://registry.npmjs.org/1808wangjingwenzhoukao/-/1808wangjingwenzhoukao-1.0.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 810,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfliE8CRA9TVsSAnZWagAA+/0P/3yl0UmOiTVQxxBhKanu\nWu860v2MV58OPJ8alO/sDPoBAf3sXerwTUb/hOgQDhulklV9ixaGTf7HUkZX\nYNuwQDww2mld+YmXdiFnRe3PIYuztnySJ7ee8AJCL/FgngOUfnBS5A9r7wo6\nvrIes69xtqrnG1lpFRqnHpC0NVLcosNKlKZlTEnPP2bHYWZdcFPAVJ/ES8ke\nmoX9UAqH55VsoWNWF3aLOp2HvKfHutCZTMOw8/H7yIlvIgl90sltqpQOrtHj\n1DoEKb4UagsQBSfjMwIv8cDXbI186OKQlibqr3UFmZTNf84rg9XogmDjJZCI\nKBZ5dJC5v2KI5Pguh/yRATgC/8D57xA32pJZm0yybCz7LKkxcK1gdTioPvlB\nc8p9fUZLJQrL8KisHdjLWDU1aNka6A30RvQEoMu2tSMLSenE0WTMS8q5LfIT\n4SQPXIhdwLHlNZiIYz7z74u4nrrn/LUroeKEhHPJekWIlp0YGlW6ouyCuWW4\nYTzarwAUM3Tr4vARSGNNy6TE+M7Eqht5VxZ/rUdjEZzqsDEvFHU6B0wlJiiw\nrWbOEqolGeQxRwpVheN2tQEK5oQaTw0HO1ioOUsm2d9+DdRSp/ffsrNmT2v+\nNEZAC0UDXdg12IjYn3HniLieU+XjCArmVRGiMmsRDJDJaXludgUQPrDdqe0/\nESbs\r\n=MsO3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQClBf4+kfKS+FonloPvVPEjCm3QbOVdZPPbxbNj5ZPq1wIgU+g7b6sqbusbb/+jKYJf2oosX4Y0sPocQ2rMSSHGQK4="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wangjingwen",
+            "email": "3155598488@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "wangjingwen",
+        "email": "3155598488@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1808wangjingwenzhoukao_1.0.0_1603674428003_0.8377145376697435"
+    },
+    "_hasShrinkwrap": false
+}

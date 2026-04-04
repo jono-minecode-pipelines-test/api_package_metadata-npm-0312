@@ -1,0 +1,45 @@
+{
+    "name": "1808_szl_utils",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1808_szl_utils@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-vtkEXFLbdywKZ+AHCyHV0Ke0o4WuSAr0mxtdfcd39pKwGo8nxadtuW4fcSrEAPnOnhEhkQ3tOO7LprCdFHAFBQ==",
+        "shasum": "8f97d2330b42a9969ed06b37f9ce5438f13a2cab",
+        "tarball": "https://registry.npmjs.org/1808_szl_utils/-/1808_szl_utils-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 303,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfjqN8CRA9TVsSAnZWagAA6m4P/0OSnlyPBK4pxaFq5IYm\nbmn0yxG6TdYdkH/FWYGfFIcuPEXR5s8a/8IQVQp2tU7BCstGiGKJ6otXQYXL\n22thIsIwsu8akLB4dHjqHL3yGrnNHpKiVqKrlIqe/TjCSUIUdrwcLLyYLa6D\nao4mqZoqoEi6uEeR7XrZ4uBVjhdO9B0vIiKuEil/KbRV5qUYdb9m8A7HWd23\nd5AnE+0+RkepPA+y28NFKlwA78Cas2htW6pHB1Xk/NOHZcSbyAvT6Es69gQR\nsXt3x0fJu/LZ+2tKgGandYABmski0lftWVo6t8XyB1L+J7y2LNffYuT7ILnJ\nq8LrqNf+/VA2su47zFBetd1exFzVrmZAXH0UiBZzW2rX+6WU3GNVEYRVN7Oc\nbNceFMv6Fg3edMB2PBv6Lsr25EATenjFtSbyNhzT29zl66ihka31kWp3yzR0\nXbcrGfmGvcb/dvtUsyrZYs0cMHfnoSrC1gkV5sHOPPgCBdTt+0ddyYlDJZG/\n8QhxcBJD9x2bRCePgLYKiGQrk70CikZ34yyJXT52u/TLBUBvGorLPR7b1kW2\nDCUmoaszEnIv/uvH/rp32mnfwWPTKXOJP95VHz6jYDhHnmsk1TcOErkB4srS\nQ1lE68J78Ef+DazogJaWRiqYFqvmv8qFjpa8AMwTCvSeWXoKuwv35v461LPN\nhjEL\r\n=fu7D\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDZub8VpYyCoI/TkTWif5UBenPeMhYU/b/UcJp6atIB1gIhAJzKzG3P3XPTXBqJLH/8/TVEhaopICj8U736mZAiEQHV"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qwe896673315",
+            "email": "m15284308939@163.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "qwe896673315",
+        "email": "m15284308939@163.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1808_szl_utils_1.0.0_1603183484099_0.9864615808032924"
+    },
+    "_hasShrinkwrap": false
+}
