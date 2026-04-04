@@ -1,0 +1,52 @@
+{
+    "name": "100881project",
+    "version": "1.0.0",
+    "description": "Projectweek2 interface2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "sensor",
+        "random",
+        "grondstoffen",
+        "temperatuur",
+        "luchtvochtigheid"
+    ],
+    "author": {
+        "name": "Amina El Azzouzi d2a"
+    },
+    "license": "ISC",
+    "_id": "100881project@1.0.0",
+    "_nodeVersion": "20.14.0",
+    "_npmVersion": "10.7.0",
+    "dist": {
+        "integrity": "sha512-zRPnSBvAyOzR6w8AttOtHHgM16ktRVsuKd8s4Kfn2WmqSPHuHvkpOM139KIo5L/frItzdZCESRBCyR3yhUnqiw==",
+        "shasum": "c8bf73da88f1acd8f163c54470fba1949708ca96",
+        "tarball": "https://registry.npmjs.org/100881project/-/100881project-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 2123,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQCnZLR4tWQrRbg2cEetYav1bNYD2ii/sN7Tgm34inodcwIgFM+XG+pd2hAMyd5h+HEuvsvEWKw2IBy1V29LAy8gadA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "student100881",
+        "email": "100881@glr.nl"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "student100881",
+            "email": "100881@glr.nl"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/100881project_1.0.0_1738223864482_0.25726657849951584"
+    },
+    "_hasShrinkwrap": false
+}

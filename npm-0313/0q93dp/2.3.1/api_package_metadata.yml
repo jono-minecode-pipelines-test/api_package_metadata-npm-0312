@@ -1,0 +1,45 @@
+{
+    "name": "0q93dp",
+    "version": "2.3.1",
+    "description": "0q93dp",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "donaldcampbell81m1"
+    },
+    "license": "ISC",
+    "_id": "0q93dp@2.3.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-Y7QNeLwdS70YxO78jQJmeU6ta2jRh8N0UmIZAJJghn/dEZMqBoVzk36U0TIPuon53qJKY37PEDSB/xvw6pVWSA==",
+        "shasum": "c4003927958719645aceac16be91366ce6cdd1ee",
+        "tarball": "https://registry.npmjs.org/0q93dp/-/0q93dp-2.3.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 815,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCR0Ni4oZVDWBULOdbVNdOHryzXxYlt/7NkitVSi03l6wIhANk/uLpacPp6cuJwIkXhGoxl+9JKQWbsKBMQNXZ33hZt"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "donaldcampbell81m1",
+        "email": "donaldcampbell81m1@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "donaldcampbell81m1",
+            "email": "donaldcampbell81m1@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0q93dp_2.3.1_1683308095120_0.47521092152335176"
+    },
+    "_hasShrinkwrap": false
+}

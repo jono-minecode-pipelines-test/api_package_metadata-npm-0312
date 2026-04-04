@@ -1,0 +1,45 @@
+{
+    "name": "10.13zy",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.13zy@1.0.0",
+    "_nodeVersion": "18.9.0",
+    "_npmVersion": "8.19.1",
+    "dist": {
+        "integrity": "sha512-t4KVch0QKBmCqNhuUmIYLYh8qUuUfBzQ1yC5EOcQ5GApbMTAmyS2KsQh1Oy1VcOksYZHCWVSvN8tNRQckStdIg==",
+        "shasum": "85ff033fadcd25e17b47a81ea76b39e6b18d6cef",
+        "tarball": "https://registry.npmjs.org/10.13zy/-/10.13zy-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 219,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDgxhvUb9Sox3P1H8De1kUZcgG9M2QRJY9yJRU0FN10+QIhAMP8v4d7XpTXqK2nEqOjS9IYCjqxwldyVOhTmUoO8OY6"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjSAolACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoVZQ//ehSFMaIJ+yz+bfXhBpY9pRWyxM38t8yP3v18oE0kyyh8wdvd\r\nsVSVzXtdRNz2TNdNI9MeMMWbqW5LOoT+HR4ziiPe/rNRK7Z8pNMsj6hDFlAZ\r\nsc6tukDngod3DrVSld5ZlsHlb4+piW8yke+v1juHZcWCvdrkJZ+7Y3zO3Jdp\r\ntOBRg8jbkP5KUKf6f6wR6Vb326dnHqXsxS1ZBrkXcN9UbceGr//ODIkCCQRl\r\n0ecBkZm/wK4wGoX6BjOfgrdcZNWEdJuGwFmGObmI4lbEskU9SafyvZ1d9Ii/\r\nrH+gPdXyPSGgOwjIqGEynpsIovmMiIPyEUOEB2AODnUkW7EelIShp4NUNRbr\r\nCujp1CVE/JlITLwO6Sbiz4B9/7zuxDdIwvdRTsAYLEg9jXZHmec4O6Y29kVj\r\nZ9sUOA0TgCNka4cu/FV1Y2mMp+0MJAI3uSuDobmL35+bIP1zYvoccSefNsoY\r\nkibuGXN/2NsW+ZS43M4C1iG2NMnuCUJweY0P9xdih1FnEHerL78O567bp/Xn\r\nSOdDAVCz0bibUy8ZFSMl1fUSJseCAV/g/wOSwMsoxFa1Q1fQZRuwmNIueCoA\r\nuE/pp79uyDgPmo1iO2XYJtLYRQ+hg9kUt/iTG/ZDLtIkzF3g1h8ilnnAwfeD\r\n7Lli2BsWKJcCfv8u6nFNDVuo2y/tr0u4YB8=\r\n=AK8X\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "wangxueer",
+        "email": "1412837970@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wangxueer",
+            "email": "1412837970@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.13zy_1.0.0_1665665572779_0.12570572609670583"
+    },
+    "_hasShrinkwrap": false
+}

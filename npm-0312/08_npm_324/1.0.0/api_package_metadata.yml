@@ -1,0 +1,51 @@
+{
+    "name": "08_npm_324",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "underscore": "^1.9.1"
+    },
+    "devDependencies": {
+        "jshint": "^2.9.6"
+    },
+    "_id": "08_npm_324@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.13.0",
+    "_npmUser": {
+        "name": "jhuebra",
+        "email": "jesus.huebra@opinno.com"
+    },
+    "dist": {
+        "integrity": "sha512-zKV+F9NfNhIloKkthZNxjeKak8IpM6e2S0EQOO+25HczUdrXGe6hqDQpai046dUC0uH3hl10uDd/EKrz3LirXg==",
+        "shasum": "5f96b5906a9549bc7abf7c5df0fd7a6f640c6585",
+        "tarball": "https://registry.npmjs.org/08_npm_324/-/08_npm_324-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 455,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJb4Hq9CRA9TVsSAnZWagAA1/oP/iNtzg9rA/bpDmeVDpmR\n6QlsdkyqLb9aex4X9i2gJ5sDY+O70iZry/mDt5vlbedyWpQlmYDCi91iK3Rg\nuPBxvp7S1vJOn5GDl+gqdT/HpayzeXrofdYTOdjbAdKcSXpd0B+YeNxHwU3L\nxfdlvXPs6Yyv+gwi1RwzqSAm+sTy3+6gW0TIALr6Flv9HntjxbK3/V6tGc/M\np/SJJDK9VXudb5idfJObPIeNtr3me9dCfEwytcPSRu9NDOh2sNesD2O9HBzQ\nPjibHPIMcm1cBKahIfYtFbsofpzvvgk2HlM5i5bL6wkH5QiQ8vlRFwe5LXXH\nf3ayE+BcHVyuccNL0UrOXnajnOLeJ/SUDIrun0bdeYViwyoUl9dFgOFzeYrE\ni9J9rKHWmBVzgc3zMAzRiV/1elrfq4hKa2AHSpVFskSp7uLn8ANSyPkKsWiN\nqgVMKGdjB7m6XH2CC+wui/OlqorKsqcp/MzThp1cZBBDTFZmn9ixDRe6DFoe\nv/qzqpEeNv3M8tupqiSN83r+Teqy6+KPMDZJ227d53pRB2VyOMves4SqzBkW\n5asSV9VbiXvAfZup26PF5Qes7jgCYUPUJJTZDVVaD3hfUGI+yPXa1s6I6sDI\nLrZrIMC9QG23UK2yCy/CHYFGI6/uYCQB9g386xHUBxMZaUvPgWYglwM5QJGi\nGK7Q\r\n=SvkG\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCu4H1b0089HoTIInv4bEjqjG2lR2qOXq3vsGBoZo3rewIhAM0ikXtZaBXT5kfTtE61u2fz8VBbxhHCB4OZU9NCsEuR"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jhuebra",
+            "email": "jesus.huebra@opinno.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/08_npm_324_1.0.0_1541438140114_0.1109168590836418"
+    },
+    "_hasShrinkwrap": false
+}

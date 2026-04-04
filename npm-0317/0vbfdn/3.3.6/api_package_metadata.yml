@@ -1,0 +1,45 @@
+{
+    "name": "0vbfdn",
+    "version": "3.3.6",
+    "description": "0vbfdn",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "anthonywilliams43se"
+    },
+    "license": "ISC",
+    "_id": "0vbfdn@3.3.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-4l2IG390fOvqeDrpaAhP78voguo69L423+VRCpEnWp0x1m8jDfiGkf1gxH7OH6wMgGQM2hG3adwX5tHeDx7lkg==",
+        "shasum": "344224b13e7b68075ac2f9de3f384b3b17fddaf9",
+        "tarball": "https://registry.npmjs.org/0vbfdn/-/0vbfdn-3.3.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 913,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDGV5JXEnuOwiZMvNK6lzzMBDhzmEEwEOAo7WfiMuc8iwIhAJhHvvS6yE2xiV75GZSobSt7OnamR1PyJIhS89Mfvu+E"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anthonywilliams43se",
+        "email": "anthonywilliams43se@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anthonywilliams43se",
+            "email": "anthonywilliams43se@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0vbfdn_3.3.6_1683445247964_0.99424786293054"
+    },
+    "_hasShrinkwrap": false
+}

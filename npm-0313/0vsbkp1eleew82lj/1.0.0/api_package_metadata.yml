@@ -1,0 +1,55 @@
+{
+    "name": "0vsbkp1eleew82lj",
+    "version": "1.0.0",
+    "description": "Package 59",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "npm",
+        "package"
+    ],
+    "author": {
+        "name": "cahyanogroge37"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "yotzyan": "11.2.0",
+        "yotzandre": "5.1.5",
+        "2oo3vyfhhbndyru3": "1.0.0"
+    },
+    "gitHead": "72614434dfb6b4e384c2ea24df730e650e9c9403",
+    "_id": "0vsbkp1eleew82lj@1.0.0",
+    "_nodeVersion": "20.2.0",
+    "_npmVersion": "9.6.6",
+    "dist": {
+        "integrity": "sha512-/mx7dupd5F7xlphCHo+bpPVOcchXRS4Sm7vqssOH6z8IUiiasjrRF0LO8lGdvmoKDFevlpled12rjz8bkoArcw==",
+        "shasum": "34d40d43e92b2c4fef5632b842bc2f81854a0e70",
+        "tarball": "https://registry.npmjs.org/0vsbkp1eleew82lj/-/0vsbkp1eleew82lj-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 389,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDAiT/Nii6enwCLia+E/f8qTqSOEgJohnHvwHyyQMQ5wgIhAMsgKgAm2pkVbp1FEY5ct09PLjX9u0OQLt2rwS9TYbNW"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "cahyanogrego37",
+        "email": "cahyanogrego37@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "cahyanogrego37",
+            "email": "cahyanogrego37@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0vsbkp1eleew82lj_1.0.0_1712252702366_0.47934076755501587"
+    },
+    "_hasShrinkwrap": false
+}

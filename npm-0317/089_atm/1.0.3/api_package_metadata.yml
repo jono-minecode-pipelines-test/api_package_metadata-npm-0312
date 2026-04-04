@@ -1,0 +1,48 @@
+{
+    "name": "089_atm",
+    "version": "1.0.3",
+    "description": "An Automated Teller Machine (ATM) system with transaction functionalities.",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "089_atm": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "089_atm@1.0.3",
+    "gitHead": "9a6040871bbda8c0c6a1e9ce244a93d959a7bdc5",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-/ec9tM9QPTtO3sXSOUz+7/XKKqeI2IdpoKKrGzLoDrZ5O4BVs3lAVh8tXXhMf0YKh+XYYmKxSDlJuvpW5xPbhQ==",
+        "shasum": "62d187a7dde0805b12ca39f2a2849e0a583093d8",
+        "tarball": "https://registry.npmjs.org/089_atm/-/089_atm-1.0.3.tgz",
+        "fileCount": 5,
+        "unpackedSize": 16247,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD1FW13tB94B69YVmZx7SKezP42guh05FrEBQD3UB9aWQIhANdaArKMwTdh3aopwCnkDVa8A8j1Q8u+P/aHs1fE/J+S"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jiyakhan1234",
+        "email": "jiyaprincess2905@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/089_atm_1.0.3_1719931945928_0.14229257226243042"
+    },
+    "_hasShrinkwrap": false
+}

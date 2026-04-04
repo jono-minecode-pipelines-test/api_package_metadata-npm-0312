@@ -1,0 +1,45 @@
+{
+    "name": "10.13-rk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.13-rk@1.0.0",
+    "_nodeVersion": "12.18.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-G/qn27ikgFvznqYcMOxCvG9SZF5PWdZgW0IaV6kSmwkM/MNu9g6TKfCqaRpLoZdz0HFA4wK1ng+QbS+EqXYoRQ==",
+        "shasum": "2fd71dd0a5853c111abe0b669d1bc23e6df13117",
+        "tarball": "https://registry.npmjs.org/10.13-rk/-/10.13-rk-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 243,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfhPAJCRA9TVsSAnZWagAA4s0P/2B01QBNyqgWuOJPLK/9\n2+PL+9QsoaIOLCystPeg/uALJpTpbycOxqp2QArQOfXN+xZxuUmhvk1KJ248\njeTcXkyE557+88ZnEdxlv4dwihwKUseo1bpRNQ/avT9x6BjEijc1D2d50Ryz\nlIgtG1lHQGn3MCUHOF6Pcxruw2NN3kvWEFMwYis+ThoEJ/uAzG41k+UoC9+m\nwepywGKLBCZU3dA4g4aefW/aZPfZLgmo1BVQdEt8/43INCChZIZIldrYo67y\n1Mw2sCcd63xvz8zgC1SbJbiPePSQSfhUbfaK8CT5N9SDbcvhPvnI0qvWEYh7\nqLtOjxFpvCDVyrUKC/WwJvgzjRcbMYkm9JZtkzr5xX1bNGBLIMZ0VmXnT5Cc\nkzaW+J5j0Y2oScjZ8hRoQBpNrsEEkcpLOhzmT1L8As6PQDx50yinp3JoETnJ\nt/aMpnbY4f/o19z0xaDgJ8itMmhPZzpL8llD5daI70WIlJNXA+BhmWHm/6U3\n3BMe3878CCQYsM1/TP7wynbDRndGePGGRqpuGbKQnH1+5Sj6YCAcwsqsMMTM\nW5lGAbOlUUXPz9Ppn5QujL0phpbBAShfMDJEB+mlJp5ZmVJSwF5s7TG6seZa\nliPrTYOCCioqUm9YeTq4LnxqFz9l0FNXdXBvb5ak2zk+cVEfm+d9QBolvkPu\nhKgO\r\n=uojK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB4w8mXAMGDcrCEtFzKxnArNC3gpQCK8e4HGnFePH7lmAiAgIHHo7jtUfIrX22io//AKiM73QUlsaI0xcYJ1xA0HFA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wulinlong",
+            "email": "2962345023@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "wulinlong",
+        "email": "2962345023@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.13-rk_1.0.0_1602547721407_0.31935503990695735"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,70 @@
+{
+    "name": "0x-name",
+    "version": "1.0.1",
+    "main": "name.js",
+    "scripts": {
+        "test": "node name.test.js"
+    },
+    "author": {
+        "name": "Marc-Andr\u00e9 Dumas",
+        "email": "madumas@madumas.ca"
+    },
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/madumas/0x-name.git"
+    },
+    "description": "0xname converts Ethereum addresses to an easy to remember, but non-unique, mnemonic. For more details visit https://0xna.me",
+    "devDependencies": {
+        "jest": "^23.6.0",
+        "eslint": "^5.12.0",
+        "eslint-config-standard": "^12.0.0",
+        "eslint-plugin-import": "^2.14.0",
+        "eslint-plugin-node": "^8.0.1",
+        "eslint-plugin-promise": "^4.0.1",
+        "eslint-plugin-standard": "^4.0.0",
+        "standard": "^12.0.1",
+        "babel-eslint": "^10.0.1"
+    },
+    "dependencies": {
+        "@codenamize/codenamize": "^1.1.1"
+    },
+    "gitHead": "187dcb11b45f2e8abb6b39e24e699661b5fcf77f",
+    "bugs": {
+        "url": "https://github.com/madumas/0x-name/issues"
+    },
+    "homepage": "https://github.com/madumas/0x-name#readme",
+    "_id": "0x-name@1.0.1",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.10.0",
+    "_npmUser": {
+        "name": "madumas",
+        "email": "madumas@madumas.ca"
+    },
+    "dist": {
+        "integrity": "sha512-pj7OwBHejPvD7+QU2wCXR62EfczhYcuftXGjiBsFTK1ocpgti+vMH9RPES7pqb/y6dqZOf06hMMPfmDFFSRZQA==",
+        "shasum": "00281b13bcc6a416c4c3ce1edb519576b7921cd8",
+        "tarball": "https://registry.npmjs.org/0x-name/-/0x-name-1.0.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 3055,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcTbq+CRA9TVsSAnZWagAAcsEQAI02jdSXGHk4GYurK6Cf\ns6QkXiqDchutX0mZtYh3XoihdFQkYCLI7cGOw4SHYhrowuLj8zk2/cSLJDqm\n9C3nXRetWJR65XnBJAckN4sTKDU5inZymEkRcFJe4hejGrhkTvEHUfnB9EZk\nw+Hv75xaKMFa06dBM+3IArd51sVXANGsAqM+/ytaYL7qCK5uRxWynPccYgKA\nrT1zPWyfpfkbQOKbu1JFm8IvBapYFEK6nxRDp2tmV/c97T4j1ojX3cAiOloy\nlxzNItC6OcgL/I6Inzpl+ps+SWjroafAxx8gSkxlABJU7bjm7r1JDE9SrIhD\nSm0AUccpj79n2BiJxzAa/Z5MHdgCAcOwo9n363AUgQFoBrIrpg/HzNxfE7Ip\n3fAnf7EHxnEysovbDV8Xwm2V1iCOsuUsopnIsqcOiIHT4XsrIpyy4CEtObSY\nbnileLVQu/arcghQJIO5+id5CeXgB7k7DjZLCjKq/CtOIBZM/gzbPr/mjakB\nqjqO5KJeBURx8XsPX00QC+FzUEzHbu8eXiQxmR/AfTjrOgGLOcE8WrLDMBMA\nbcvBD7hjWnhn01vh+85owmxy/6nsNU4StXepwbDWcENiqm3OE51bPwO16OXh\nua11AAxmS+HOHq/6UIojq8vcO4dpoFEodV7/b+ZkFNZy+O78KTP3dNSmO2Jk\nUIqI\r\n=uyN9\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDel3qD6rTHc1jtZotDeEZ1JdgsueO7Ikcmhm2ySmOMcAIgE/xiIHdAf94vmDRBeeQPhgcYt+22VGPpENOeWADqLNQ="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "madumas",
+            "email": "madumas@madumas.ca"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0x-name_1.0.1_1548597950253_0.3137945577403183"
+    },
+    "_hasShrinkwrap": false
+}

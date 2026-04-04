@@ -1,0 +1,43 @@
+{
+    "name": "100",
+    "version": "0.0.1",
+    "description": "test",
+    "main": "server.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server.js"
+    },
+    "keywords": [
+        "hello world"
+    ],
+    "author": {
+        "name": "xs"
+    },
+    "license": "mit",
+    "_id": "100@0.0.1",
+    "_shasum": "d8ae4c3ab20cac381198938738d7223183142724",
+    "_from": ".",
+    "_npmVersion": "1.4.9",
+    "_npmUser": {
+        "name": "xiaosheng",
+        "email": "xs.cctv@163.com"
+    },
+    "maintainers": [
+        {
+            "name": "xiaosheng",
+            "email": "xs.cctv@163.com"
+        }
+    ],
+    "dist": {
+        "shasum": "d8ae4c3ab20cac381198938738d7223183142724",
+        "tarball": "https://registry.npmjs.org/100/-/100-0.0.1.tgz",
+        "integrity": "sha512-I1YrQa9a9Jv6fM/cLyddkxVRo+spYj1ZA/gWQd63Zc7UMZ7BGRVqthd7oj/+RUMdRgZFuld2Uo/CWdLrpEUHKQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD1Up09L+ST840dYnHfIwKcZU7gAvbcFcGaN8S+C9jHmQIgaQ3rh2p4d8w15cd7lYwpqEfp4QcTculDF7Rv8myOixY="
+            }
+        ]
+    },
+    "directories": {}
+}

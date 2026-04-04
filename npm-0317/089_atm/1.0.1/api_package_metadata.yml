@@ -1,0 +1,48 @@
+{
+    "name": "089_atm",
+    "version": "1.0.1",
+    "author": "",
+    "license": "ISC",
+    "_id": "089_atm@1.0.1",
+    "bin": {
+        "089_atm": "main.js"
+    },
+    "dist": {
+        "shasum": "804aa2fb2c982fd0e806208875256f68ef5c5a60",
+        "tarball": "https://registry.npmjs.org/089_atm/-/089_atm-1.0.1.tgz",
+        "fileCount": 5,
+        "integrity": "sha512-m+wXTZCavgdsqX+FJacj1b+NRBw4NvEc9opiFWdf0c8KQe7FtuSlHGTz7ZiYUAiXiq29Dti8Fvk1x9GZIOSYwA==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCMF+7FnteWRjfA12N3ao+p5qWZzuJw9DysVt5GEUVjGQIhALRUoFKF3dElfPZc4NZmE9qxlV5BL+sw1TOc8zHd+MHl",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 16173
+    },
+    "main": "index.js",
+    "type": "module",
+    "gitHead": "9a6040871bbda8c0c6a1e9ce244a93d959a7bdc5",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "jiyakhan1234",
+        "email": "jiyaprincess2905@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "description": "\ufffd\ufffd# ATM\r ",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/089_atm_1.0.1_1719931663837_0.09395719186799623",
+        "host": "s3://npm-registry-packages"
+    }
+}

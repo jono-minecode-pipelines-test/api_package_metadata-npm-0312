@@ -1,0 +1,53 @@
+{
+    "name": "1.11zk2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "lyh": "command.js"
+    },
+    "directories": {
+        "lib": "lib"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "commander": "^6.2.1"
+    },
+    "_id": "1.11zk2@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-1JWkl9qQnqoCM/oX7lHI1s70nXUjRLzQqOtEhmWbXWYfLmKkAU1fNi1VWoBuD+NwbJiON8S70glETQOP6oqMLg==",
+        "shasum": "f9cdc50d852dbdcb68316be1fd9ced246cdab787",
+        "tarball": "https://registry.npmjs.org/1.11zk2/-/1.11zk2-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 2412,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf+7ZVCRA9TVsSAnZWagAA9psQAKT+GQDXFCnFaPx9GgpG\nyB5lG+pJ4qYqvF08Mfgy865xLbUR9mH3s901pC89dBHH0n1iG5Tc6+i2oTut\nmdY7rDBy4Llk+/WL++3T0M0LE1oMUK2W1NIvVkPf/R1hbWxCa6yElpwRqRKs\n21AwuwCrS4Uc8LvrH7Z5B84Gw/AGDU0HT/i2iQ6roShL9O5BEOgi0ec9dmX4\nlylNo7+be3AH8FoigjZhcm3YoocWpCv9DhrDVFfzF+ALEzFlxc0zcvIXz96e\nsx43YKk5AbsvaO98HAMuxNiWTaJyjLlsjHBl+Xzlyyp4nW4qf1ZUb0CRnNne\nWnc9tSx/PfYbjVlkVfYaz0Fr6UT7ZtjAeaYO3xg2X6eWAhKP6sI71LyorrcZ\nhSMhSgBMHazYOZ0Wa1sFB4JoymhxiqIOy74Hp75R4pXzdcIPm0y1vW0frKB9\n/45b3T2SpbM9Z7LctFAw/RedsueqqBEyTgYaXggrCwXI2A1eLm5LUGneMj3t\nfqB2+ie5Zirt3TVGy6eHbSojFgD2yFOWpNiJy3X6m+hUfABuHRd4I+Nb0y6A\nq+kgLdNnsZk6reYDm3I9w61+dtbyQz9MPcgpO6DpkVFgfjAh00wgybCbvocB\nzh+Ylva6o0oc7PLJuFTPkzux8UAM5AUwGSQoigk/TbfPAVCo/VZQF5oOmmKa\n5cI6\r\n=RNBG\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDQisa8qbCSL3zBE7CIobUk24SNscGGTszmVvsgJARZbQIgewZqZjsaxtl1SM58vFeJri/vmgOkVeyQNZ+9cVqNt0I="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liyonghao",
+        "email": "1184616168@qq.com"
+    },
+    "maintainers": [
+        {
+            "name": "liyonghao",
+            "email": "1184616168@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1.11zk2_1.0.0_1610331732783_0.9093954135644222"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,71 @@
+{
+    "name": "0x0range-homebridge-homeassistant",
+    "version": "1.0.1",
+    "description": "sd",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/saaak/homebridge-homeassistant-saaak.git"
+    },
+    "keywords": [
+        "homeassistant",
+        "homebridge"
+    ],
+    "author": {
+        "name": "saaak"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/saaak/homebridge-homeassistant-saaak/issues"
+    },
+    "homepage": "https://github.com/saaak/homebridge-homeassistant-saaak#readme",
+    "dependencies": {
+        "eventsource": "^0.2.1",
+        "request": "^2.69.0"
+    },
+    "engines": {
+        "homebridge": "^1.1.0",
+        "node": "^14.15.1"
+    },
+    "devDependencies": {
+        "eslint": "4.18.2",
+        "eslint-config-airbnb-base": "^11.1.0"
+    },
+    "gitHead": "83b83bdfef9cfbd3b78871be939a881fdc361de5",
+    "_id": "0x0range-homebridge-homeassistant@1.0.1",
+    "_nodeVersion": "12.14.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-Dbbcm9ahyxwoC7Yb40MUAt+DNiQEMVeP3ftHGqQzj77NhP0z7lFLQLg6hVhZVrikhUXQ1fiZAaEnLpJm23RufQ==",
+        "shasum": "7ac94b2dd596473f75f03a06fd75e6386fcbc473",
+        "tarball": "https://registry.npmjs.org/0x0range-homebridge-homeassistant/-/0x0range-homebridge-homeassistant-1.0.1.tgz",
+        "fileCount": 19,
+        "unpackedSize": 120242,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfzCduCRA9TVsSAnZWagAAK6EP/07rELQKlAesJlryVOJu\nlPLeH2mRIQn40i9K/OfoJ9MXxJuLWRttPvSURtrCbDS5P6njsbmkZU25CbAx\nTZPbwt1E0J9BE9ib5NMhgzbxeJDrDSt0MWTuxrGxvY+OmaY8Lul/z6qi9qRX\nwa4ZJ2diQ9vynCYiE44pFBohu5j0j0jetvrSNET5Eh/Wy6uCmSRe4mzaPoPt\nnBVhQIvKdmtculZjOOROmfmVT0z67wnd7kadbAtS8RS3tH6ySTW8tO+BQ0EL\nl7JyFtqRnn2vJjxkAN2HVUa1zC/vFrtX6Ijy5L0BaGcFxbVazs2moMxT3/0P\ncUWk+GAqTXW3+fg5hUb6L+T1V5pDN6hFKqPtRsOalzmT/19PfpTyr65ce7gS\nvBsFCrhrL9zhze2SK6mkMBJJBpfDzTczaXuGSv+antB7pZBHvTCGWSQDbjDA\nPxWIlSv405ZHxu2ySZvpBgk0ZHIZJHis5Qo7iZigve5wvgUW0rjXaWUHDyuz\nrQzawsJ7WERMVY1wUJGDB7BKiRDIeCqWreRVKcuVaAwIFbasn5r3TZLzZHF9\nTYn1tLzC1V7NgE8evifWpLXReBdYu6tulBkL+00uK6okNkCKA/Y+6cuv7dty\n8wXbtEfo8weMB+HhRyHI9WrOCIdMeTtPqtF/OZ5NtttK43d633zZteMYx6+x\nMLwn\r\n=82KY\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDRWdJWfSaA8Vce9G7xh0bmaOdOV+89dzeVJ9uxa2gOawIgXNm3npWVU8vFb53bsW49fHgRrLB06cG51OFHaD+ceQ0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0x0range",
+        "email": "npmjs@mischli.ch"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0x0range",
+            "email": "npmjs@mischli.ch"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0x0range-homebridge-homeassistant_1.0.1_1607214957649_0.02029939557723015"
+    },
+    "_hasShrinkwrap": false
+}

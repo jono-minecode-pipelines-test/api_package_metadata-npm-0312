@@ -1,0 +1,50 @@
+{
+    "name": "08_node",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "mysql": "^2.18.1"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abc"
+    },
+    "license": "ISC",
+    "_id": "08_node@1.0.0",
+    "_nodeVersion": "12.18.4",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-qbqu5iD5aoPgEd1rMEkQuW91G/O8SZ4fSCM9ulCHNmxnw0m21UGTe3rnkUohLTDPmXv8L0+dG93eg1DxorrfRg==",
+        "shasum": "17f69efc6508f0c24e34a8781e39e6925b8c33d5",
+        "tarball": "https://registry.npmjs.org/08_node/-/08_node-1.0.0.tgz",
+        "fileCount": 21,
+        "unpackedSize": 6600,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfcvE1CRA9TVsSAnZWagAANk8P/A194ymMtbUr+aTkymMg\nVkHLRVbOUp36MpCZYSfl8DfkxosNX4K5hlmmvjbYJsToiPmFP0eOsVLzz0Ke\neg9F3iGjavxH7FhVVwKrl33l2tGk21V61MBxXdXHuW3+eRnnpwFEmPtpEY2A\nMj34IHoao6dVXYXGw0MzAEGqAcndnh36Tn5ZmQdgmB6Xr7DJzmjwnSXp6zFk\nQaetQbftwGToeWe1WnfMPOGv2K0VDsHgrzI5FnLBhWcoMEjZRLBqgaGnnjBD\nfJ+vwoB7znZnhD2RrA+S31TVqpqdIOtoeqzv9u/CkRK7KwG0DDCwVZsxBad5\njMG/f4ZTGmqU3MrZkU2YI7jLIhuCc1LtxIq8ia0rwvDMvl6yEP/AKs6L2qlW\nD2IM7krZMpm39O25YfOVz/UI9/MDn7Ujydv0Dua96QKGBMsl9dg420De32fp\n/btzVHtXewWacDk3cIGmf85R8ShIoM2b4IdEnbYx7TOLgjXLrG4Fptg2d6BY\n+0io3o5TdW4DvCitpKgI6YpcLSt3axcMp8myjblYpw/19i2MZHmns8eK4h2D\n5Lkqt4UPuPgEjTKsRKEjzFG9ZCuO7uLj0OuWf4yl11Vok5PaS1ARO/JNoKQC\nY7NLYVoKtbjEPrdh8VLPoPiI8tE/Pz6BU7eQOlydurSCkjC/l25G16NcOW99\nKC3T\r\n=JdYR\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIE1lDX1oPIl4IEZw74JmHD2bsDCxo0TN9yrK3Kqi3+8/AiEAhoB0kcjRnI8iBC5iqKMpCwvij3Tk3xcdUjMGGMYNvZg="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lrb572",
+            "email": "1420069396@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "lrb572",
+        "email": "1420069396@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/08_node_1.0.0_1601368373255_0.5128311970404458"
+    },
+    "_hasShrinkwrap": false
+}
